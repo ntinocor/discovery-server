@@ -1,2 +1,2 @@
-# discovery-server
-Service discovery and registration server using Spring Cloud Netflix Eureka.
+# Eureka Discovery Server
+Run `mvn spring-boot:run`. Dashboard http://localhost:8761.
